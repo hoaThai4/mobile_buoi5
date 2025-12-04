@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <style>
+      .bg { fill: #E6F3FF; }
+      .wrapper { fill: #F5DEB3; stroke: #DAA520; stroke-width: 2; }
+      .filling { fill: #FF8C00; }
+      .text { font-size: 38px; font-weight: bold; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="600" height="400" class="bg"/>
+  <ellipse cx="200" cy="180" rx="70" ry="90" class="wrapper" transform="rotate(-20 200 180)"/>
+  <ellipse cx="320" cy="200" rx="70" ry="90" class="wrapper" transform="rotate(10 320 200)"/>
+  <ellipse cx="420" cy="160" rx="70" ry="90" class="wrapper" transform="rotate(25 420 160)"/>
+  <circle cx="200" cy="180" r="30" class="filling"/>
+  <circle cx="320" cy="200" r="30" class="filling"/>
+  <circle cx="420" cy="160" r="30" class="filling"/>
+  <text x="300" y="350">GỎI CUỐN TÔM THỊT</text>
+</svg>

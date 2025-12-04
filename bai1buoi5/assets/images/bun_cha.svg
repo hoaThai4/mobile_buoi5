@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <style>
+      .bg { fill: #FFF8DC; }
+      .bowl { fill: #E8E8E8; stroke: #999; stroke-width: 2; }
+      .noodles { fill: #F5DEB3; }
+      .meat { fill: #CD853F; }
+      .text { font-size: 42px; font-weight: bold; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="600" height="400" class="bg"/>
+  <ellipse cx="300" cy="220" rx="150" ry="80" class="bowl"/>
+  <path d="M 150 220 L 300 280 L 450 220" class="noodles" fill="none" stroke="#F5DEB3" stroke-width="4"/>
+  <path d="M 170 220 L 300 290 L 430 220" class="noodles" fill="none" stroke="#F5DEB3" stroke-width="3"/>
+  <rect x="270" y="200" width="60" height="50" class="meat" rx="5"/>
+  <circle cx="280" cy="240" r="8" class="meat"/>
+  <circle cx="320" cy="225" r="8" class="meat"/>
+  <text x="300" y="370">BÚN CHẢ HÀ NỘI</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <style>
+      .bg { fill: #F5DEB3; }
+      .bowl { fill: #E8E8E8; stroke: #999; stroke-width: 2; }
+      .broth { fill: #D2691E; opacity: 0.8; }
+      .noodles { fill: #F5DEB3; stroke: #DAA520; stroke-width: 1; }
+      .meat { fill: #8B4513; }
+      .text { font-size: 48px; font-weight: bold; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="600" height="400" class="bg"/>
+  <ellipse cx="300" cy="220" rx="150" ry="80" class="bowl"/>
+  <path d="M 150 220 Q 150 280 300 300 Q 450 280 450 220" class="broth"/>
+  <path d="M 200 240 Q 210 260 220 270" class="noodles" fill="none"/>
+  <path d="M 250 235 Q 265 255 280 270" class="noodles" fill="none"/>
+  <path d="M 300 235 Q 320 260 340 275" class="noodles" fill="none"/>
+  <rect x="280" y="200" width="40" height="30" class="meat" rx="5"/>
+  <text x="300" y="380">PHỞ BÒ HÀ NỘI</text>
+</svg>

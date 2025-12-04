@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <style>
+      .bg { fill: #F5F5DC; }
+      .plate { fill: #FFFACD; stroke: #999; stroke-width: 2; }
+      .nem { fill: #D2691E; stroke: #8B4513; stroke-width: 1; }
+      .text { font-size: 42px; font-weight: bold; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="600" height="400" class="bg"/>
+  <ellipse cx="300" cy="220" rx="140" ry="100" class="plate"/>
+  <rect x="200" y="160" width="40" height="80" class="nem" rx="5" transform="rotate(-20 220 200)"/>
+  <rect x="260" y="150" width="40" height="80" class="nem" rx="5" transform="rotate(-5 280 190)"/>
+  <rect x="320" y="155" width="40" height="80" class="nem" rx="5" transform="rotate(10 340 195)"/>
+  <rect x="380" y="170" width="40" height="80" class="nem" rx="5" transform="rotate(25 400 210)"/>
+  <text x="300" y="360">NEM RÁN</text>
+</svg>

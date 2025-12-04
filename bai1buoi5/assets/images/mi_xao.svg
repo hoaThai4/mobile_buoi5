@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <style>
+      .bg { fill: #FFF8DC; }
+      .plate { fill: #FFFACD; stroke: #999; stroke-width: 2; }
+      .noodles { fill: #FFD700; }
+      .meat { fill: #CD853F; }
+      .egg { fill: #FFD700; stroke: #DAA520; stroke-width: 1; }
+      .text { font-size: 42px; font-weight: bold; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="600" height="400" class="bg"/>
+  <ellipse cx="300" cy="220" rx="140" ry="100" class="plate"/>
+  <circle cx="280" cy="200" r="50" class="noodles"/>
+  <circle cx="320" cy="230" r="40" class="noodles" opacity="0.7"/>
+  <rect x="340" y="180" width="50" height="40" class="meat" rx="5"/>
+  <circle cx="240" cy="270" r="30" class="egg"/>
+  <circle cx="255" cy="285" r="12" class="meat"/>
+  <text x="300" y="360">MÌ XÀO HOA QUỲ</text>
+</svg>

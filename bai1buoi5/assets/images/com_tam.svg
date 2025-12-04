@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <style>
+      .bg { fill: #F5F5DC; }
+      .plate { fill: #FFFACD; stroke: #999; stroke-width: 2; }
+      .rice { fill: #F5DEB3; }
+      .meat { fill: #8B4513; }
+      .egg { fill: #FFD700; stroke: #DAA520; stroke-width: 1; }
+      .text { font-size: 36px; font-weight: bold; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="600" height="400" class="bg"/>
+  <ellipse cx="300" cy="220" rx="140" ry="100" class="plate"/>
+  <ellipse cx="280" cy="210" rx="80" ry="60" class="rice"/>
+  <rect x="260" y="240" width="80" height="40" class="meat" rx="5"/>
+  <circle cx="350" cy="200" r="35" class="egg"/>
+  <circle cx="365" cy="215" r="15" class="meat"/>
+  <text x="300" y="360">CƠM TẤM SƯỜN NƯỚNG</text>
+</svg>

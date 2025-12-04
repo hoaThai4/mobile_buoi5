@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <style>
+      .bg { fill: #FFF8DC; }
+      .bread { fill: #D2B48C; stroke: #8B7355; stroke-width: 2; }
+      .filling { fill: #FF6347; }
+      .text { font-size: 42px; font-weight: bold; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="600" height="400" class="bg"/>
+  <ellipse cx="300" cy="200" rx="120" ry="90" class="bread"/>
+  <rect x="180" y="180" width="240" height="40" class="bread"/>
+  <circle cx="250" cy="200" r="15" class="filling"/>
+  <circle cx="300" cy="200" r="15" class="filling"/>
+  <circle cx="350" cy="200" r="15" class="filling"/>
+  <text x="300" y="360">BÁNH MÌ THỊT NƯỚNG</text>
+</svg>

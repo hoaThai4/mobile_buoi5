@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <style>
+      .bg { fill: #F5F5DC; }
+      .plate { fill: #FFFACD; stroke: #999; stroke-width: 2; }
+      .fish { fill: #FFB347; stroke: #FF8C00; stroke-width: 2; }
+      .char { fill: #8B4513; }
+      .text { font-size: 42px; font-weight: bold; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="600" height="400" class="bg"/>
+  <ellipse cx="300" cy="220" rx="140" ry="100" class="plate"/>
+  <path d="M 200 200 Q 250 150 350 200 Q 300 250 200 200" class="fish"/>
+  <ellipse cx="220" cy="190" rx="8" ry="10" class="char"/>
+  <line x1="210" y1="210" x2="240" y2="230" class="char" stroke-width="2"/>
+  <line x1="260" y1="215" x2="290" y2="240" class="char" stroke-width="2"/>
+  <line x1="320" y1="210" x2="350" y2="225" class="char" stroke-width="2"/>
+  <text x="300" y="360">CHẢ CÁ HÀ NỘI</text>
+</svg>

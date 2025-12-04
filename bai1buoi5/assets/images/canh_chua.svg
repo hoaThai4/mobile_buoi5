@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <style>
+      .bg { fill: #E8F4F8; }
+      .bowl { fill: #E8E8E8; stroke: #999; stroke-width: 2; }
+      .broth { fill: #FF6347; opacity: 0.6; }
+      .noodles { fill: #F5DEB3; }
+      .text { font-size: 42px; font-weight: bold; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="600" height="400" class="bg"/>
+  <ellipse cx="300" cy="220" rx="150" ry="80" class="bowl"/>
+  <ellipse cx="300" cy="220" rx="140" ry="70" class="broth"/>
+  <path d="M 200 220 Q 220 240 240 260" class="noodles" fill="none" stroke="#F5DEB3" stroke-width="3"/>
+  <path d="M 280 210 Q 300 235 320 265" class="noodles" fill="none" stroke="#F5DEB3" stroke-width="3"/>
+  <path d="M 360 215 Q 370 240 380 270" class="noodles" fill="none" stroke="#F5DEB3" stroke-width="3"/>
+  <text x="300" y="360">CANH CHUA CÁ</text>
+</svg>

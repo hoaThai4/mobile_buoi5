@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <style>
+      .bg { fill: #F5F5DC; }
+      .plate { fill: #FFFACD; stroke: #999; stroke-width: 2; }
+      .rice { fill: #F5DEB3; }
+      .shrimp { fill: #FF6347; }
+      .egg { fill: #FFD700; stroke: #DAA520; stroke-width: 1; }
+      .veg { fill: #32CD32; }
+      .text { font-size: 38px; font-weight: bold; fill: #333; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="600" height="400" class="bg"/>
+  <ellipse cx="300" cy="220" rx="140" ry="100" class="plate"/>
+  <ellipse cx="270" cy="210" rx="90" ry="70" class="rice"/>
+  <circle cx="250" cy="180" r="12" class="shrimp"/>
+  <circle cx="280" cy="175" r="12" class="shrimp"/>
+  <circle cx="310" cy="185" r="12" class="shrimp"/>
+  <circle cx="330" cy="200" r="28" class="egg"/>
+  <circle cx="340" cy="215" r="10" class="veg"/>
+  <circle cx="250" cy="250" r="8" class="veg"/>
+  <text x="300" y="360">CƠM CHIÊN DƯƠNG CHÂU</text>
+</svg>
